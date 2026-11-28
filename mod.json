@@ -1,17 +1,18 @@
 {
-	"geode": "$6.0.0",
+	"geode": "6.0.0",
 	"gd": {
 		"win": "2.2091",
-		"android": "2.2091", 
+		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "$cilisius_particlezero",
-	"name": "$ParticleZero",
-	"version": "$1.0.0",
-	"developer": "$Cilisius",
-	"description": "$This is a simple mod This mod optimizes the game by removing particles and more.",
-	"dependencies": {
-		"geode.node-ids": ">=v6.0.0"
-	}
+	"version": "v1.0.0",
+	"id": "cilisius.particlezero",
+	"name": "ParticleZero",
+	"developer": "cilisius",
+	"description": "Lightweight performance mod that enables Auto LDM and disables player particles to boost FPS.",
+	"tags": [
+		"performance",
+		"offline"
+	]
 }
